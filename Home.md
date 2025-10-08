@@ -49,11 +49,45 @@ Find and collect a Magic Mushroom
 ```
 Simply collect a mushroom to turn into Big Mario. These can be commonly found across the game.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321910.png">
+
 ```
 Now You're Playing With Fire! (1)
 Find and collect a Fire Flower
 ```
 When you're Big Mario, the Mushrooms are will be replaced with Fire Flowers. Collecting one will give you the Fire power-up, which allows you to shoot fireball to defeat enemies more easily.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321911.png">
+
+```
+I'm a Super Star! (1)
+Find and collect a Starman
+```
+Stars are rarer power-up that gives Mario temporary invincibility. They're usually found in the first level of a world, inside brick blocks.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321912.png">
+
+```
+1-Up (2)
+Get 4 lives
+```
+You start the game with 3 lives, so collecting one more should give you the achievement. This can be done with different methods, like finding hidden 1-UP Mushrooms, collecting 100 coins, or defeating enemies in a row using a Koopa Shell.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321913.png">
+
+```
+If I Were a Rich Man (1)
+Collect 50 Coins
+```
+Coins are commonly found in the air and inside ?-blocks. Bricks can sometimes give multiple coins.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321914.png">
+
+```
+Top of the Flagpole (3)
+Earn a 5000 Point Bonus by touching the top of the flagpole
+```
+You need to have enough speed when jumping from the big staircase at the end to touch the top of the flagpole
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
