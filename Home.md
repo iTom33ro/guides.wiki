@@ -4,12 +4,12 @@ Replace this sentence by inserting a picture/banner of the game here for visual 
 
 |   |   |
 |:--|:--|
-|Set Difficulty|Number between 1 to 10|
-|Approximate time to master|Time needed in hours|
-|Minimum numbers of playthroughs needed|If more than one, specify a reason (like difficulty)|
-|Number of missable achievements|If the number is less than 5, specify the achievements|
-|Does difficulty affect achievements?|Yes/No/Not applicable|
-|Hardest achievement of the set|Achievement name here|
+|Set Difficulty|6/10|
+|Approximate time to master|8-10 hours|
+|Minimum numbers of playthroughs needed|2|
+|Number of missable achievements|0|
+|Does difficulty affect achievements?|Not applicable|
+|Hardest achievement of the set|[Master Treasure Hunter VIII](https://retroachievements.org/achievement/39672)|
 
 # 2) Introduction
 
