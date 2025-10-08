@@ -190,7 +190,7 @@ Ascend to the clouds
 ```
 You need to reach the Sky Bonus to unlock this achievement, which can be done by climbing on vines hidden inside brick blocks in a few levels. The earlier stage you can do this is World 2-1, on the section with ?-Blocks and Brick Blocks above them, one containing a vine that can bring you to the bonus section.
 
-## Step 3: Fancy Mushrooms Picker Achievements | **Total points: 999**
+## Step 3: Fancy Mushrooms Picker Achievements | **Total points: 77**
 
 There are 10 hidden 1-UP Mushrooms throughout the game, which are inside hidden blocks or bricks. Most of the mushrooms can be spawned if you collect every coin in the third level of the previous World, which explains the other requirement for the achievements.
 
