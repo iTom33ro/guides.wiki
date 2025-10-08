@@ -17,7 +17,7 @@ In this section, you can give a short synopsis about the game, your feelings abo
 
 # 3) Walkthrough
 
-[**Step 1: Basic Achievements**](#step-1-dummy-step--total-points-999)
+[**Step 1: Basic Achievements**](#step-1-basic-achievements--total-points-56)
 
 These are simple achievements that can be naturally unlocked by playing the game.
 
