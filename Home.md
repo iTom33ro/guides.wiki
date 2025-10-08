@@ -40,6 +40,7 @@ Dummy step. Remove if unnecessary.
 * Extra lives can be earned by finding hidden 1-UP Mushrooms, getting 100 coins, and killing enemies in a row with shells.
 * Some pipes and entered and they can bring you to bonus areas, often containing coins. They can also be used to skip some parts of the level.
 * When getting a Game Over, you can hold A while pressing Start to bring you at the beginning of the world you died in, instead of at the beginning of the game. Doing so may block some achievements from being gotten.
+* After beating the game once, the Hard Mode will be activated. In this mode, the enemies are stronger, the platforms are shorter, and some levels are replaced by their harder counterparts. Beating Hard Mode doesn't unlock anything in the game, but it is required to get a few achievement.
 
 ***
 
