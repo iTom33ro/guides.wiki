@@ -161,6 +161,30 @@ Discover a secret in World 1-2
 ```
 You'll likely get both of the achievements around the same time. Near the end of the stage, ride the rising platforms, and jump above the bricks. Keep walking to the right and you'll come across the Warp Zone. There, you can instantly warp to World 2, 3, or 4.
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321927.png">
+
+```
+I Know Another Shortcut! (3)
+Discover a secret in World 4-2
+```
+This one is similar to the previous one, except that the rising platforms are found earlier in the level. Reach on the top of the stage and go right, jumping over gaps, where you'll find another Warp Zone, but this one can only take you to World 5.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321928.png">
+
+```
+Emergency Exit from Underground (3)
+Enter the Warp Zone on the surface of World 4-2
+```
+Turns out that the World 5 isn't the only world you can warp to. After the first falling platforms, there are some invisible block that you can use to reach a brick block containing a vine. Climbing on it will bring you outside, where there's another Warp Zone that leads you to World 6, 7, or 8.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321925.png">
+
+```
+Sky High (3)
+Ascend to the clouds
+```
+You need to reach the Sky Bonus to unlock this achievement, which can be done by climbing on vines hidden inside brick blocks in a few levels. The earlier stage you can do this is World 2-1, on the section with ?-Blocks and Brick Blocks above them, one containing a vine that can bring you to the bonus section.
+
 ## Step 3: Dummy Step 3 | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
