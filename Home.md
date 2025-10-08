@@ -95,7 +95,7 @@ You need to have enough speed when jumping from the big staircase at the end to 
 Celebrate in Style (3)
 Finish a level with lots of fireworks
 ```
-Touching the flagpole when the last digit of the timer is 6 will produce fireworks when you get inside the castle.
+Touching the flagpole when the last digit of the timer is either 1, 3 or 6, will produce fireworks when you get inside the castle.
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321916.png">
 
@@ -145,9 +145,21 @@ Rescue the princess for the second time
 ```
 After beating the game once, the Hard Mode will be activated, with replaces the enemies with more difficult ones, makes the platforms shorter, and some levels are replaced with their harder counterparts. Beating the game again in this mode should unlock the achievement.
 
-## Step 2: Dummy Step 2 | **Total points: 999**
+## Step 2: Secrets | **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321924.png">
+
+```
+What Are You Doing Up There? (2)
+Take Mario to the top of the screen in World 1-2
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321926.png">
+
+```
+I Know a Shortcut! (2)
+Discover a secret in World 1-2
+```
+You'll likely get both of the achievements around the same time. Near the end of the stage, ride the rising platforms, and jump above the bricks. Keep walking to the right and you'll come across the Warp Zone. There, you can instantly warp to World 2, 3, or 4.
 
 ## Step 3: Dummy Step 3 | **Total points: 999**
 
