@@ -39,7 +39,7 @@ Dummy section that can be used for any other comments not already applied in the
 
 ***
 
-## Step 1: Basic Achievements | **Total points: 999**
+## Step 1: Basic Achievements | **Total points: 56**
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321909.png">
 
