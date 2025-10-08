@@ -49,6 +49,12 @@ Find and collect a Magic Mushroom
 ```
 Simply collect a mushroom to turn into Big Mario. These can be commonly found across the game.
 
+```
+Now You're Playing With Fire! (1)
+Find and collect a Fire Flower
+```
+When you're Big Mario, the Mushrooms are will be replaced with Fire Flowers. Collecting one will give you the Fire power-up, which allows you to shoot fireball to defeat enemies more easily.
+
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
