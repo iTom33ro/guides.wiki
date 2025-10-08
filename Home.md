@@ -23,9 +23,9 @@ These are simple achievements that can be naturally unlocked by playing the game
 
 ***
 
-[**Step 2: Dummy Step 2**](#step-2-dummy-step-2--total-points-999)
+[**Step 2: Secrets**](#step-2-dummy-step-2--total-points-999)
 
-Dummy step. Remove if unnecessary.
+These achievements are for finding secrets throughout the game.
 
 ***
 
