@@ -1,4 +1,4 @@
-Replace this sentence by inserting a picture/banner of the game here for visual flair if you want to.
+![alt](https://mario.wiki.gallery/images/f/fc/SuperMarioBrosArtwork2.jpg)
 
 # 1) Synopsis
 
