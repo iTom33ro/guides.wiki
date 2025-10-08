@@ -190,6 +190,86 @@ Ascend to the clouds
 ```
 You need to reach the Sky Bonus to unlock this achievement, which can be done by climbing on vines hidden inside brick blocks in a few levels. The earlier stage you can do this is World 2-1, on the section with ?-Blocks and Brick Blocks above them, one containing a vine that can bring you to the bonus section.
 
-## Step 3: Dummy Step 3 | **Total points: 999**
+## Step 3: Fancy Mushrooms Picker Achievements | **Total points: 999**
 
-Empty Dummy Step, remove if unnecessary.
+There are 10 hidden 1-UP Mushrooms throughout the game, which are inside hidden blocks or bricks. Most of the mushrooms can be spawned if you collect every coin in the third level of the previous World, which explains the other requirement for the achievements.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321959.png">
+
+```
+Fancy Mushrooms Picker I (2)
+Collect the hidden 1-up on World 1-1
+```
+The 1-UP is found in a hidden block before the first pit.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321960.png">
+
+```
+Fancy Mushrooms Picker II (2)
+Collect the hidden 1-up on World 1-2
+```
+The 1-UP is found in a brick block on top of the stage after the first pit. Try breaking the next block to make the mushroom fall instantly.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321961.png">
+
+```
+Fancy Mushrooms Picker III (10)
+Collect all coins on World 1-3 and collect the hidden 1-up on World 2-1
+```
+There are 23 coins in total that you need to collect in World 1-3 to make the 1-UP appear. The mushroom is located in an hidden block after the staircase at the beginning of the level. An invisible coin block must be used to hit the hidden block with the 1-UP.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321962.png">
+
+```
+Fancy Mushrooms Picker IV (10)
+Collect all coins on World 2-3 and collect the hidden 1-up on World 3-1
+```
+You need to collect all 35 coins in World 2-3 to make the 1-UP appear. It can be found in a hidden block above the bridge.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321963.png">
+
+```
+Fancy Mushrooms Picker V (10)
+Collect all coins on World 3-3 and collect the hidden 1-up on World 4-1
+```
+22 coins are needed to be collected in World 3-3 to make the 1-UP appear. The mushroom is located in an hidden block above the line of 4 ?-Blocks.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321964.png">
+
+```
+Fancy Mushrooms Picker VI (10)
+Collect all coins on World 4-3 and collect the hidden 1-up on World 5-1
+```
+You need 27 coins from World 4-3 to spawn the 1-UP. It is found in an hidden block between the vertical line of blocks and 2 brick blocks.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321964.png">
+
+```
+Fancy Mushrooms Picker VII (10)
+Collect all coins on World 5-3 and collect the hidden 1-up on World 6-1
+```
+As 5-3 is an harder version of 1-3, 23 are needed to be collected. The 1-UP is behind the broken stone staircase.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321965.png">
+
+```
+Fancy Mushrooms Picker VIII (10)
+Collect all coins on World 6-3 and collect the hidden 1-up on World 7-1
+```
+Collect 24 coins in 6-3 to spawn the 1-UP Mushroom, which is in an invisible block above the second pipe.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321966.png">
+
+```
+Fancy Mushrooms Picker IX (10)
+Collect all coins on World 7-3 and collect the hidden 1-up on World 8-1
+```
+7-3 has the same 35 coins as 2-3. The 1-UP is located between 2 pipes where a Buzzy Beetle moves around.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321967.png">
+
+```
+Fancy Mushrooms Picker X (3)
+Collect the hidden 1-up on World 8-2
+```
+No coins are needed to be collected to spawn the 1-UP. It is inside a brick block directly above the Springs.
