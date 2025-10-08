@@ -89,6 +89,62 @@ Earn a 5000 Point Bonus by touching the top of the flagpole
 ```
 You need to have enough speed when jumping from the big staircase at the end to touch the top of the flagpole
 
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321915.png">
+
+```
+Celebrate in Style (3)
+Finish a level with lots of fireworks
+```
+Touching the flagpole when the last digit of the timer is 6 will produce fireworks when you get inside the castle.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321916.png">
+
+```
+She's in Another What?? (3)
+Find out where the princess is in World 1-4
+```
+You'll naturally get the achievement as soon as you beat the castle stage in World 1.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321917.png">
+
+```
+Going For a Dip (2)
+Enter a water level
+```
+There are a few water levels throughout the game, mainly World 2-2 and World 7-2.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321918.png">
+
+```
+A-Maze-ing! (4)
+Solve the maze in World 7-4
+```
+Choosing the wrong path will bring you to a earlier point of the level. The correct solution to the level is: Bottom-Middle-Top-Top-Middle-Top.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321919.png">
+
+```
+A-Maze-ing! (4)
+Solve the maze in World 7-8
+```
+Entering the wrong pipe will bring you to the first room.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321920.png">
+
+```
+Saved the Girl (10)
+Rescue the Princess
+```
+The Princess is in World 8-4, and saving her will mark the game as beaten.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321921.png">
+
+```
+Saved the Girl Again! (25)
+Rescue the princess for the second time
+```
+After beating the game once, the Hard Mode will be activated, with replaces the enemies with more difficult ones, makes the platforms shorter, and some levels are replaced with their harder counterparts. Beating the game again in this mode should unlock the achievement.
+
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
 Empty Dummy Step, remove if unnecessary.
