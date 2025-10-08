@@ -33,9 +33,12 @@ These achievements are for finding secrets throughout the game.
 
 Dummy step. Remove if unnecessary.
 
-# 4) Dummy Section (conclusion/tips and tricks)
+# 4) General Tips And Tricks
 
-Dummy section that can be used for any other comments not already applied in the previous three sections. Remove for yourself if not necessary.
+* The game is divided into 8 Worlds, each one having 4 stages. Completing one level usually takes around 2 minutes.
+* There are a few power-ups in the game. The Super Mushrooms turns in into Big Mario, and you can take a extra hit from enemies before you die. The Fire Flowers replaces the mushrooms when you're in the big form, and they turn you into Fire Mario, which allows you to shoot fireball to defeat enemies more easily. The Stars are rare, and they grant you temporary invincibility to defeat enemies by touching them.
+* Extra lives can be earned by finding hidden 1-UP Mushrooms, getting 100 coins, and killing enemies in a row with shells.
+* Some pipes and entered and they can bring you to bonus areas, often containing coins. They can also be used to skip some parts of the level.
 
 ***
 
