@@ -39,11 +39,15 @@ Dummy section that can be used for any other comments not already applied in the
 
 ***
 
-## Step 1: Dummy Step | **Total points: 999**
+## Step 1: Basic Achievements | **Total points: 999**
 
-Here is where you list the achievements and a guide for each. If multiple achievements are similar to each other and don't need a separate guide, feel free to put multiple achievement blocks below each other with a description after the final one.
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321909.png">
 
-For achievement blocks, please copy the one you prefer from [this page](https://github.com/RetroAchievements/guides/wiki/Achievement-Code-Blocks), or use this [generator](https://raguides-template-generator.vercel.app/) to convert all achievements of a set.
+```
+Shroooooms... (1)
+Find and collect a Magic Mushroom
+```
+Simply collect a mushroom to turn into Big Mario. These can be commonly found across the game.
 
 ## Step 2: Dummy Step 2 | **Total points: 999**
 
