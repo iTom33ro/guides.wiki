@@ -290,6 +290,16 @@ Complete World 1 without losing a life
 Master Treasure Hunter I (10)
 Collect 120 coins in World 1 without losing a life
 ```
-**1-1:** Collect the 3 coins from the ?-blocks, and also make sure you get a Magic Mushroom, then enter the fourth pipe that takes you to a bonus room with 19 coins. Don't forget to hit the ?-block for an extra coin before the end of the level.
+**1-1:** 
+* Collect the 3 coins from the ?-blocks, and also make sure you get a Magic Mushroom;
+* Enter the fourth pipe that takes you to a bonus room with 19 coins;
+* Don't forget to hit the ?-block for an extra coin before the end of the level.
 
-**1-2:** Get the Fire Flower and the 4 coins from the ?-blocks, then defeat the Goomba between the block structures. Hit brick block as many times as you can to get coins, then get the next 11 coins found in the air. There's also a hidden multi-coin block, which requires a power-up to break the brick below it. Collect the 6 coins above the bricks, then enter the first pipe that takes you to a bonus room with with 18 coins and another brick block containing multiple coins. Make your way to the flagpole, as no other coins can be found after exiting from the secret room.
+**1-2:** 
+* Get the Fire Flower and the 4 coins from the ?-blocks;
+* Defeat the Goomba between the block structures, and hit brick block as many times as you can to get coins;
+* Get the next 11 coins found in the air;
+* There's an hidden multi-coin block, which requires a power-up to break the brick below it;
+* Collect the 6 coins above the bricks;
+* Enter the first pipe that takes you to a bonus room with with 18 coins and another brick block containing multiple coins;
+* Make your way to the flagpole, as no other coins can be found after exiting from the secret room.
