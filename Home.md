@@ -303,3 +303,13 @@ Collect 120 coins in World 1 without losing a life
 * Collect the 6 coins above the bricks;
 * Enter the first pipe that takes you to a bonus room with with 18 coins and another brick block containing multiple coins;
 * Make your way to the flagpole, as no other coins can be found after exiting from the secret room.
+
+**1-3:**
+* Collect the first 6 coins found at the beginning of the level, carefully avoiding the enemies;
+* Get both of the coins when falling. You can use the lift to try again if you fail to collect them the first time;
+* Use the moving platform to reach the island with 4 coins;
+* Collect the pair of coins while jumping from the moving lifts;
+* Get the last 5 coins found in this level.
+
+**1-4:**
+* After the section with the fire bars, there's an empty room with 6 hidden blocks with coins inside. At this point, you should get the achievement.
