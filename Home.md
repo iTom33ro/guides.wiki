@@ -273,3 +273,21 @@ Fancy Mushrooms Picker X (3)
 Collect the hidden 1-up on World 8-2
 ```
 No coins are needed to be collected to spawn the 1-UP. It is inside a brick block directly above the Springs.
+
+## Step 4: Master Plumber and Master Treasure Hunter Achievements | **Total points: 77**
+
+There are 2 achievements per world for beating it without dying, with the other ones having an additional requirement for collecting a certain number of coins.
+
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321971.png">
+
+```
+Master Plumber I (10)
+Complete World 1 without losing a life
+```
+<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/321979.png">
+
+```
+Master Treasure Hunter I (10)
+Collect 120 coins in World 1 without losing a life
+```
+**1-1:** Collect the 3 coins from the ?-blocks, and also make sure you get a Magic Mushroom, then enter the fourth pipe that takes you to a bonus room with 19 coins. Don't forget to hit the ?-block for an extra coin before the end of the level.
